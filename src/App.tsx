@@ -6,7 +6,7 @@ import {
   ChevronRight, X, Send, Droplets, Wrench, Mail, Calendar,
   Vote, FolderOpen, BookOpen, Shield, FileCheck, ArrowLeft,
   UserPlus, UserCheck, MapPin, Phone, AtSign, PartyPopper,
-  ChevronLeft, Heart, Star, Clock3, Globe
+  Star
 } from 'lucide-react';
 import {
   societies, birthdays, news, photoReports, newEmployees,
